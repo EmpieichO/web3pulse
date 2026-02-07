@@ -1,11 +1,6 @@
-
-
-## Selecting the best blockchain platform
-
 Given blockchain's unique properties and diverse use cases as seen above, there is no one-size-fits-all formula for selecting the right one for your business. 
 
 With the range of options to choose from—public, private, consortium, and hybrid blockchains—understanding your specific needs is essential.
-
 
 
 ### Know your use case

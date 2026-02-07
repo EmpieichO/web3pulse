@@ -1,5 +1,3 @@
-## Defining a blockchain
-
 The Oxford Online Dictionary defines blockchain as:
 
 - "A system in which a record of transactions, especially those made in a cryptocurrency, is maintained across computers that are linked in a peer-to-peer (P2P) network."[^1]

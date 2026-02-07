@@ -1,5 +1,3 @@
-What is Cryptography?
-
 Cryptography is to Blockchain Technology what Mathematics is to Science.
 
 Much as Science could have never gone anywhere without Mathematics, so it is with Blockchain without Cryptography.

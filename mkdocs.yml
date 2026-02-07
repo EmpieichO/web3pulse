@@ -1,5 +1,5 @@
 site_name: Blockchain Research Portal
-site_url: https://sitename.example
+site_url: https://empieicho.github.io/web3pulse/
 theme:
   name: material
   font:
@@ -29,7 +29,7 @@ theme:
 nav:
   - index.md
   - Blockchain basics: 
-    - Introduction: blockhain-basics/index.md
+    - Defining a blockchain: blockhain-basics/index.md
     - Blockchain features: blockhain-basics/blockchain-features.md
     - Blockchain use cases: blockhain-basics/blockchain-usecases.md
     - Selecting a blockchain: blockhain-basics/selecting-a-blockchain.md
@@ -37,7 +37,7 @@ nav:
     - Blockchain in a nutshell: blockchain-infrastruture/blockchain-in-a-nutshell.md
     - Essential infrastructure: blockchain-infrastruture/blockchain-infrastructure.md
   - Cryptography:
-    - Introduction: cryptography/index.md
+    - What is cryptography?: cryptography/index.md
 
 markdown_extensions:
   - attr_list
