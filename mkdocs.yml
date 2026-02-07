@@ -1,0 +1,71 @@
+site_name: Blockchain Research Portal
+site_url: https://sitename.example
+theme:
+  name: material
+  font:
+    text: Roboto
+    code: Red Hat Mono
+  logo: assets/web3pulse_logo1.png
+  favicon: assets/just-pulse.ico
+  features:
+    - navigation.footer
+  palette:
+    # Dark Mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Dark mode
+      primary: teal
+      accent: deep purple
+
+    # Light Mode
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Light mode
+      primary: blue grey
+      accent: deep orange
+
+nav:
+  - index.md
+  - Blockchain basics: 
+    - Introduction: blockhain-basics/index.md
+    - Blockchain features: blockhain-basics/blockchain-features.md
+    - Blockchain use cases: blockhain-basics/blockchain-usecases.md
+    - Selecting a blockchain: blockhain-basics/selecting-a-blockchain.md
+  - Blockchain infrastructure:
+    - Blockchain in a nutshell: blockchain-infrastruture/blockchain-in-a-nutshell.md
+    - Essential infrastructure: blockchain-infrastruture/blockchain-infrastructure.md
+  - Cryptography:
+    - Introduction: cryptography/index.md
+
+markdown_extensions:
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - footnotes
+
+# extra:
+#   social:
+#     - icon: assets/linkedin-icon
+#       link: https://www.linkedin.com/in/anthony-mpho-matlala-537321137
+    # - icon: assets/Twitter-X-icon
+    #   link: https://x.com/tonymatlala
+
+copyright: Copyright &copy; 2026 Anthony Mpho Matlala
