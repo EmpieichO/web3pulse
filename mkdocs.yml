@@ -36,6 +36,11 @@ nav:
   - Blockchain infrastructure:
     - Blockchain in a nutshell: blockchain-infrastruture/blockchain-in-a-nutshell.md
     - Essential infrastructure: blockchain-infrastruture/blockchain-infrastructure.md
+  - Blockchain APIs:
+    - Introducing blockchain APIs: blockchain-apis/index.md
+    - Types of blockchain APIs: blockchain-apis/types-of-b-apis.md
+    - More blockchain API types: blockchain-apis/more-api-types.md
+    - How to use APIs: blockchain-apis/how-to-use-apis.md
   - Cryptography:
     - What is cryptography?: cryptography/index.md
 
