@@ -1,11 +1,11 @@
 
-In this document we discuss its major features, types, use cases of blockchains, and estimate its cost implications.
+In this document we discuss blockchain's major features, types, use cases, and hints to cost implications.
 
-This document guides you through the complexities of choosing the right blockchain technology for your business needs.
+We also guide you through the complexities of choosing the right blockchain technology for your business needs.
 
 ## Common blockchain features
 
-Blockchain technology, the foundation of cryptocurrencies, is clearly growing in popularity and gaining trust largely due to its design features and favourable properties – like decentralization, immutability and transparency – which offer many significant advantages such as resistance to corruption.
+Blockchain technology, the foundation of cryptocurrencies, is clearly gaining popularity and gaining trust largely due to its design features and favourable properties – like decentralization, immutability and transparency – which offer many significant advantages such as resistance to corruption.
 
 On the 13th of April, 2025, the global cryptocurrency market cap was 2.69T USD, mostly dominated by Bitcoin at 62% (1.676T USD).[^5]
 
