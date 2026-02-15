@@ -1,0 +1,1297 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://empieicho.github.io/web3pulse/blockhain-basics/blockchain-usecases/">
+      
+      
+        <link rel="prev" href="../blockchain-features/">
+      
+      
+        <link rel="next" href="../selecting-a-blockchain/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/just-pulse.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Blockchain use cases - Blockchain Research Portal</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRed+Hat+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Red Hat Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#government" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Blockchain Research Portal" class="md-header__button md-logo" aria-label="Blockchain Research Portal" data-md-component="logo">
+      
+  <img src="../../assets/web3pulse_logo1.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blockchain Research Portal
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Blockchain use cases
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="deep-purple"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Blockchain Research Portal" class="md-nav__button md-logo" aria-label="Blockchain Research Portal" data-md-component="logo">
+      
+  <img src="../../assets/web3pulse_logo1.png" alt="logo">
+
+    </a>
+    Blockchain Research Portal
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome to Web3pulse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain basics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain basics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Defining a blockchain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../blockchain-features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain use cases
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain use cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#government" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Government
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#supply-chain-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supply chain management
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vehicle-ownership-records" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vehicle ownership records
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-loyalty-programs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Customer loyalty programs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tracking-and-verifying-carbon-credits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tracking and verifying carbon credits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#education" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Education
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custody-of-personal-identification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Custody of personal identification
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-use-cases-a-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other use cases: A summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#footnotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Footnotes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../selecting-a-blockchain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selecting a blockchain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain infrastructure
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain infrastructure
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-infrastruture/blockchain-in-a-nutshell/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain in a nutshell
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-infrastruture/blockchain-infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Essential infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain APIs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducing blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/types-of-b-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Types of blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/more-api-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    More blockchain API types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/how-to-use-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to use APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptography
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cryptography
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What is cryptography?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#government" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Government
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#supply-chain-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supply chain management
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vehicle-ownership-records" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vehicle ownership records
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-loyalty-programs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Customer loyalty programs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tracking-and-verifying-carbon-credits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tracking and verifying carbon credits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#education" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Education
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custody-of-personal-identification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Custody of personal identification
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-use-cases-a-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other use cases: A summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#footnotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Footnotes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Blockchain use cases</h1>
+
+<p>Although blockchain technology is relatively nascent, its potential to disrupt many business sectors is beyond doubt.</p>
+<p>Some of these sectors are: </p>
+<ul>
+<li>Supply Chain Management, Finance, Banking, Payments, Cyber Security, Forecasting, Networking and the IoT, Insurance, Private Transport and Ride Sharing, Voting, and many more.<sup id="fnref:9"><a class="footnote-ref" href="#fn:9">1</a></sup> </li>
+</ul>
+<h3 id="government">Government</h3>
+<p>In the public sector, blockchain technologies can help reduce and eliminate, </p>
+<ul>
+<li>Bureaucratic red tape. </li>
+<li>Corruption in government agencies. </li>
+</ul>
+<p>For example, welfare, disability, veterans and unemployment benefits can be verified and distributed more efficiently, and thus reducing fraud and waste in the process. </p>
+<p>Smart contracts can be deployed to make sure government funds are released (to contractors for completed work, or foreign governments in the case of aid) only when certain conditions are met.</p>
+<p>Blockchain technology can help improve <em>security</em>, <em>efficiency</em>, and <em>transparency</em> in government processes across the board.<sup id="fnref:10"><a class="footnote-ref" href="#fn:10">2</a></sup> </p>
+<h3 id="supply-chain-management">Supply chain management</h3>
+<p>Blockchain, with its distributed ledger feature, can provide:</p>
+<ul>
+<li>A single source of truth. It can reduce data fragmentation and errors and improve end-to-end tracking.</li>
+<li>Increased transparency. The catalyst necessary for fostering trust among partners, optimising processes, reducing costs, and enhancing government readiness.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11">3</a></sup> </li>
+</ul>
+<h3 id="vehicle-ownership-records">Vehicle ownership records</h3>
+<p>Blockchain immutability is a valuable feature, with uses that reach well beyond cryptocurrencies.</p>
+<p>It is an important aspect for tracking provenance<sup id="fnref:12"><a class="footnote-ref" href="#fn:12">4</a></sup> of various assets.</p>
+<p>For instance, immutable records can be useful for governments in verifying vehicle ownership. </p>
+<p>Relying on paper-based certificate of ownership is substandard and unreliable, as it can be easily lost or damaged. </p>
+<p>Blockchain can be utilised in keeping records of all registered vehicles: specific details, VIN, service records, etcetera. </p>
+<p>This could simplify the process of buying and selling cars while reducing complexity and risks.</p>
+<h3 id="customer-loyalty-programs">Customer loyalty programs</h3>
+<p>The transparent and distributed nature of blockchains enables the creation of a secure and transparent system that can be shared among multiple parties. </p>
+<p>Such a system could allow users to better leverage their customer identities to benefit from loyalty programs. </p>
+<p>It means companies can create programs that offer a multiplayer mode, where customers can earn loyalty points or rewards from multiple entities. </p>
+<p>This enables access to a broader range of rewards and benefits, increasing customer satisfaction</p>
+<h3 id="tracking-and-verifying-carbon-credits">Tracking and verifying carbon credits</h3>
+<p>Blockchain transparency can also help combat climate change by providing reliable tracking and verification of <em>carbon credits</em> for environmental conservation efforts.</p>
+<p><em>Carbon credits</em> are permits that allow the owner to emit a certain amount of carbon dioxide or other greenhouse gases. </p>
+<p>Blockchain provides a transparent and secure platform for tracking, trading and managing carbon credits, creating more effective climate change strategies and reducing global carbon emissions.</p>
+<h3 id="education">Education</h3>
+<p>Given the increasing prevalence of online and distance learning, there is a need for reliable systems for independently verifying student's academic credentials.</p>
+<p>A blockchain-based system can create a way for employers and other educational institutions to securely access students' records and transcripts. </p>
+<p>It could actually help collaboration between universities and other large institutions in combatting fraud.</p>
+<p>Also, students would no longer need to wait for their desired course to be offered at Harvard if Oxford provides it online—their academic records and grades could be transferred instantly and seamlessly.</p>
+<h3 id="custody-of-personal-identification">Custody of personal identification</h3>
+<p>Blockchain transparency, and their tamper-resistant record-keeping, make it ideal for tracking digital identities and their associated  data. </p>
+<p>It is therefore most suitable for creating a blockchain-based system for securing and managing <em>personal identification custody</em>.</p>
+<p>Blockchains are also useful for creating digital <em>chains of custody</em> for personal identification documents, ensuring a secure and traceable record of who accessed and handled the information. </p>
+<p>Blockchain's tamper-resistant nature ensures that personal identification data remains secure and protected from unauthorized access or modification. </p>
+<p>These systems ensure that identification data cannot be shared without the ID owner's explicit consent. </p>
+<p>This means, every time a request for data is made, the ID owner is prompted to give permission to reveal the credential.</p>
+<h2 id="other-use-cases-a-summary">Other use cases: A summary</h2>
+<p>Blockchain technology has moved beyond finance, finding applications in many other industries.</p>
+<p>We summarise more use cases in the table below.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><em>Use case</em></th>
+<th style="text-align: left;"><em>Properties exploited</em></th>
+<th style="text-align: left;"><em>Description and Functionality</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Land Ownership Records</td>
+<td style="text-align: left;">Immutability, Distributed, Security.</td>
+<td style="text-align: left;">A secure and reliable system for recording and managing land ownership. Enables 3rd parties to verify owner and land details, by uploading a digital file with the details and matching them against records stored on the blockchain.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Voting</td>
+<td style="text-align: left;">Immutability, Transparency, Security.</td>
+<td style="text-align: left;">Blockchain-based system for – recording voter registration, verification of voter identity, electronic counting of votes. An immutable, publicly-viewable ledger of recorded votes. E.g.s, <a href="https://democracy.earth/">Democray.Earth</a> and <a href="https://followmyvote.com/">followmyvote.com</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Banking and Payments</td>
+<td style="text-align: left;">Decentralization, Distributed,  Security</td>
+<td style="text-align: left;">A system that allows anyone with internet access to send money instantly, across borders, with relatively low fees. E.g., <a href="https://www.abra.com/">Abra blockchain</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Forecasting</td>
+<td style="text-align: left;">Transparency, Security, Decentralization.</td>
+<td style="text-align: left;">A globally decentralized platform for research, consulting, analysis, forecasting, and market predictions—featuring an intuitive interface for placing and tracking bets on sports, stocks, and elections. E.g., <a href="https://github.com/AugurProject">Augur Project</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Networking and the IoT</td>
+<td style="text-align: left;">Decentralization, Distributed, Transparency.</td>
+<td style="text-align: left;">A decentralized network for IoT devices, where blockchain is implemented as a public ledger for a large number of devices, eliminating a central location to handle communications between them. E.g., <a href="https://adeptiot.co.za/">Adept</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Insurance</td>
+<td style="text-align: left;">Decentralization, Security, Scalability.</td>
+<td style="text-align: left;">Blockchain can be used for – managing trust in the global insurance market, verifying many types of data in insurance contracts (such as the insured person’s identity), – and be combined with oracles to integrate real-world data with blockchain smart contracts.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Private Transport and Ride Sharing</td>
+<td style="text-align: left;">Transparency, Security.</td>
+<td style="text-align: left;">Decentralized peer-to-peer ridesharing apps, allowing both car owners and users to arrange terms and conditions in a secure way, without third party providers. Built-in e-wallets can allow car owners to automatically pay for parking, highway tolls, even electricity top-ups for their vehicle.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Charity</td>
+<td style="text-align: left;">Transparency, Security, Decentralization.</td>
+<td style="text-align: left;">Charity system utlising blockchain’s secure and transparent distributed ledger to track donations from donors to the intended recipients.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Healthcare</td>
+<td style="text-align: left;">Security, Decentralization.</td>
+<td style="text-align: left;">A secure blockchain-based platform for storing data (medical records) and sharing it with authorized professionals or patients.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Real estate</td>
+<td style="text-align: left;">Decentralization, Distributed,  Security.</td>
+<td style="text-align: left;">A blockchain-secured platform for real estate record-keeping, used to track, verify ownership, ensure accuracy of documents and transfers of property deeds.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="footnotes">Footnotes</h2>
+<!-- [^13]:  Source: The Capital https://medium.com/thecapital/how-to-choose-the-right-blockchain-for-your-business-needs-0a7d954a64c0  -->
+
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:9">
+<p>Source: Future Thinkers <a href="https://futurethinkers.org/industries-blockchain-disrupt/">https://futurethinkers.org/industries-blockchain-disrupt/</a>&#160;<a class="footnote-backref" href="#fnref:9" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:10">
+<p>Source: Bernard Marr <a href="https://bernardmarr.com/here-are-10-industries-blockchain-is-likely-to-disrupt/">https://bernardmarr.com/here-are-10-industries-blockchain-is-likely-to-disrupt/</a>&#160;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:11">
+<p>Source: Forbes Tech Council <a href="https://www.forbes.com/councils/forbestechcouncil/2023/04/12/18-ways-blockchain-could-soon-disrupt-multiple-functions-and-industries/">https://www.forbes.com/councils/forbestechcouncil/2023/04/12/18-ways-blockchain-could-soon-disrupt-multiple-functions-and-industries/</a>&#160;<a class="footnote-backref" href="#fnref:11" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:12">
+<p>Definition: Provenance of assets refers to the historical record and traceability of an asset's origin, ownership, and transaction history.&#160;<a class="footnote-backref" href="#fnref:12" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../blockchain-features/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Blockchain features">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Blockchain features
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../selecting-a-blockchain/" class="md-footer__link md-footer__link--next" aria-label="Next: Selecting a blockchain">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Selecting a blockchain
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Anthony Mpho Matlala
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.footer"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

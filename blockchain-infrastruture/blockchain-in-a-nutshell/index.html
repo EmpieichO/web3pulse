@@ -1,0 +1,1433 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://empieicho.github.io/web3pulse/blockchain-infrastruture/blockchain-in-a-nutshell/">
+      
+      
+        <link rel="prev" href="../../blockhain-basics/selecting-a-blockchain/">
+      
+      
+        <link rel="next" href="../blockchain-infrastructure/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/just-pulse.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Blockchain in a nutshell - Blockchain Research Portal</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRed+Hat+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Red Hat Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#blockchain-as-a-ledger" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Blockchain Research Portal" class="md-header__button md-logo" aria-label="Blockchain Research Portal" data-md-component="logo">
+      
+  <img src="../../assets/web3pulse_logo1.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blockchain Research Portal
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Blockchain in a nutshell
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="deep-purple"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Blockchain Research Portal" class="md-nav__button md-logo" aria-label="Blockchain Research Portal" data-md-component="logo">
+      
+  <img src="../../assets/web3pulse_logo1.png" alt="logo">
+
+    </a>
+    Blockchain Research Portal
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome to Web3pulse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain basics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain basics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Defining a blockchain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/blockchain-features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/blockchain-usecases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain use cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/selecting-a-blockchain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selecting a blockchain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain infrastructure
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain infrastructure
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain in a nutshell
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain in a nutshell
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#blockchain-as-a-ledger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain as a ledger
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Blockchain as a ledger">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#full-nodes-and-rpc-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full nodes and RPC nodes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blockchain-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain properties
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blockchain-building-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain building blocks
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Blockchain building blocks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nodes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transactions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blockchain-the-ledger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain: The ledger
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#validators-or-miners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Validators or miners
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consensus-protocol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consensus protocol
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#public-key-cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public-key cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#smart-contracts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smart contracts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#footnotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Footnotes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../blockchain-infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Essential infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain APIs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducing blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/types-of-b-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Types of blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/more-api-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    More blockchain API types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-apis/how-to-use-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to use APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptography
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cryptography
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What is cryptography?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#blockchain-as-a-ledger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain as a ledger
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Blockchain as a ledger">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#full-nodes-and-rpc-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full nodes and RPC nodes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blockchain-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain properties
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blockchain-building-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain building blocks
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Blockchain building blocks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nodes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transactions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blockchain-the-ledger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blockchain: The ledger
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#validators-or-miners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Validators or miners
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#consensus-protocol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consensus protocol
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#public-key-cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public-key cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#smart-contracts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smart contracts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#footnotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Footnotes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Blockchain in a nutshell</h1>
+
+<p>In this document we briefly describe blockchains and their associated networks, highlight their robust properties, as well as explore blockchain's main building blocks.</p>
+<h2 id="blockchain-as-a-ledger">Blockchain as a ledger</h2>
+<p>A blockchain is defined as a special distributed ledger.</p>
+<p>"<em>Blockchain</em> is a shared, immutable ledger that facilitates the process of recording transactions and tracking assets in a business network."<sup id="fnref:a"><a class="footnote-ref" href="#fn:a">1</a></sup> </p>
+<p>It is important to distinguish between a blockchain and its associated network of nodes.</p>
+<p>While a <em>blockchain</em> refers to a record of transactions, hence a ledger, in the form of serially linked blocks, its associated <em>blockchain network</em> is a peer-to-peer (P2P) network of nodes (literally, computers connected over the internet) participating in buiding the blockchain.</p>
+<p>So, a blockchain is said to be <em>distributed</em> if every node in the network keeps the same copy of the ledger.</p>
+<p>These nodes participate by either submitting transactions to the blockchain network, or validating and adding transactions to blocks.</p>
+<p>We right away notice two types of actors in a blockchain network: </p>
+<ul>
+<li>Users who simply submit transactions to a blockchain network, using crypto wallets.</li>
+<li>Validators involved in the blockchain network by validating transactions, adding valid transactions to blocks, and distributing blocks to other nodes.</li>
+</ul>
+<h3 id="full-nodes-and-rpc-nodes">Full nodes and RPC nodes</h3>
+<p>Validators utilise full nodes: These are nodes with the capacity to store the entire blockchain history, and have the capacity to participate in validating transactions, creating blocks, and maintaining network consensus.</p>
+<p>Now, how does a crypto wallet enable a user to submit transactions to a blockchain network?</p>
+<p>Wallets rely on RPC nodes to communicate with blockchain networks.</p>
+<p>RPC, stands for Remote Procedure Call, a protocol that enables applications to request services from programs on other computers.</p>
+<p>Such services include; login verification, file downloads, and database queries. </p>
+<p>An RPC node is therefore a server that acts as an intermediary between external applications, like crypto wallets, and blockchain networks.</p>
+<p>A wallet sends a request, referred to as an RPC call, over the network to an RPC server. The RPC server processes the requests, fetches data from the blockchain network, and returns a response. </p>
+<p>Thus RPC nodes facilitate communication between wallets and blockchain networks.</p>
+<h3 id="blockchain-properties">Blockchain properties</h3>
+<p>Compared to other systems, blockchains come with advantageous properties:</p>
+<ul>
+<li>
+<p><strong>Distributed</strong>: Blockchains being distributed ledgers, means every full node on the P2P blockchain network has a copy of the ledger, in its latest state.</p>
+</li>
+<li>
+<p><strong>Decentralized</strong>: Control and decision-making are spread across participating nodes on the P2P blockchain network. This is done by employing a stipulated consensus protocol. </p>
+</li>
+<li>
+<p><strong>Consensus</strong>: A specified consensus algorithm is utilised to enable collective agreement on which blocks should be added to the blockchain. A majority of participating nodes must agree in all decisions. </p>
+</li>
+<li>
+<p><strong>Security</strong>: Blockchains implement cryptographically secure primitives, like hash functions, to link blocks chronologically as they are added to a blockchain. This guarantees integrity of the information stored in blockchains.</p>
+</li>
+<li>
+<p><strong>Immutability</strong>: The above-mentioned properties ensure that data stored in a blockchain is tamperproof, and therefore unalterable. </p>
+</li>
+<li><strong>Transparency</strong>: All transaction data is made public, allowing interested party to access it through block explorers and APIs. </li>
+</ul>
+<p>Take a look at "<a href="">Understanding Blockchain</a>" document for an in-depth discussion on these properties. </p>
+<h3 id="blockchain-building-blocks">Blockchain building blocks</h3>
+<p>There are a few components a blockchain cannot do without. </p>
+<p>We delve into a few details so as to hint at the resources required to run a functional blockchain network.</p>
+<h4 id="nodes">Nodes</h4>
+<p>These are computers connected via the internet to form the P2P network called the <em>blockchain network</em>.</p>
+<p>All nodes participating in a blockchain network must install its core software. </p>
+<ul>
+<li>That is, the blockchain protocol, its dependencies, and everything each node needs to effectively collaborate with its peers.</li>
+</ul>
+<p>An elaborate exposition on the different kinds of blockchain nodes is the subject of a separate document.</p>
+<p>The most essential nodes are: full nodes and RPC nodes. </p>
+<p>As discussed above, their functions are as follows, </p>
+<ul>
+<li>Full nodes: Store the ledger, validate transactions, add transactions to blocks, update the distributed ledger, relay data to other nodes on the network, and participate in the network consensus.</li>
+<li>RPC nodes: Although RPC nodes can act as full nodes, they typically assume the role of intermediaries between wallets and the blockchain network.</li>
+</ul>
+<h4 id="transactions">Transactions</h4>
+<p>Fundamental to most blockchains is the concept of a transaction.</p>
+<p>A transaction literally refers to value being moved from one wallet address to another.</p>
+<p>But the concept of a transaction is more robust than that, especially in the Ethereum context:</p>
+<ul>
+<li>Any creation of a smart contract is in itself a transaction.  </li>
+<li>Transacting with a smart contract is also a transaction. i.e., Triggering a smart contract to carry out any action it is programmed to perform when the right conditions are met. </li>
+</ul>
+<p>Therefore, any change of state within a smart contract constitutes a transaction.</p>
+<p>Users use wallets to send transactions to the blockchain network for processing. </p>
+<p>A transaction is considered finalized when the block it is added to is recorded in the blockchain.</p>
+<h4 id="blocks">Blocks</h4>
+<p>A block is a package of collated valid transactions. </p>
+<p>Randomly selected validators validate transactions and add them into block, up to a maximum of about 30 million gas limit.</p>
+<p>Selected validator propose completed blocks for addition to the blockchain. </p>
+<p>A two-thirds majority of the Ethereum network validators must attest to the validity of a proposed block for it to be permanently added to the blockchain.</p>
+<p>How many transactions can be packed into a block?</p>
+<p>Except for a few outliers, a block can consist of 70 to 400 transactions (as seen in blocks 22225130 to 22225318, cf. Etherscan.io).  </p>
+<p>Average block sizes for the 6 months period depicted in the figure below, ranged between 62,286 to 121,177 bytes.</p>
+<p><img alt="Figure: Ethereum Average Block Size" src="../../img/ethereum-average-block-s.svg" /></p>
+<h4 id="blockchain-the-ledger">Blockchain: The ledger</h4>
+<p>As mentioned before, a blockchain is a distributed ledger, a chain of chronologically linked blocks.</p>
+<p>Selected validators propose blocks, and a majority of validators need to attest to the validity of the blocks before they can be permanently recorded in the blockchain.</p>
+<p>The first block to constitute the chain is called the <em>genesis block</em>, and it is of <em>block height</em> 0. </p>
+<p>Each time a block is added to the blockchain, the block height increases by 1. </p>
+<p>So the height reflects the position of the block in the blockchain. </p>
+<p>The block height 22225317, observed on the 8th of April 2025 in Etherscan.io, indicates the Ethereum blockchain consisted of 22225318 blocks at that time.</p>
+<p>The <em>height</em> of the blockchain is always 1 less than the number of blocks. </p>
+<h4 id="validators-or-miners">Validators or miners</h4>
+<p>Blockchains that reach consensus through Proof-of-Stake rely on validators, while those using Proof-of-Work need miners.</p>
+<p>A validator refers both to a full node used for validator functions for the blockchain network, and a person who sets up and runs a full node to validate transactions. </p>
+<p>You need to stake 32 ETH to become a validator on the Ethereum network.</p>
+<p>Similarly, a miner refers to both a node used for mining, and a person who sets up a node for mining purposes. </p>
+<p>Mining involves solving complex mathematical puzzles. And, miners utilise specialised, powerful computers for this purpose.</p>
+<p>These two actors are vital in reaching blockchain consensus.</p>
+<h4 id="consensus-protocol">Consensus protocol</h4>
+<p>The consensus protocol forms part of the core software that each participating node on the network has to install and run.</p>
+<p>Participanting nodes of any blockchain must follow specified rules (that is, protocols) in their interaction with each other, as well as how they can contribute to the network's consensus.</p>
+<p>These include how transactions are processed, stored in the shared ledger, and how to deploy and execute smart contracts. </p>
+<p>This protocol needs to be secure against attacks such as the <a href="">51% attack</a>, where a single or few entities gain control of more than half (51%) of network's staking capacity (or computational power in the PoW case).</p>
+<h4 id="public-key-cryptography">Public-key cryptography</h4>
+<p>The presumption with blockchain networks is that they are insecure, and no participant bestows trust on others. </p>
+<ul>
+<li>
+<p>There is a possibility that someone will try to have unauthorised access to other parties' assets, in an attempt to spend or hijack them.</p>
+</li>
+<li>
+<p>And, no one is assumed innocent. Some users may try to double-spend their tokens. </p>
+</li>
+</ul>
+<p>For this reason, we need mechanisms that prevent such fraudulent activities.</p>
+<p>That’s why we need mechanisms that protect the network from such fraud.</p>
+<p>This is where cryptography comes in. In particular, public-key cryptography.</p>
+<p>With public-key cryptography, participants can generate a pair of keys: A <em>private key</em> and a <em>public key</em>.</p>
+<ul>
+<li>A <em>public key</em> is publicised and used to identify the user in the network, while the <em>private key</em> must be kept secret.</li>
+<li>A <em>public key</em> is unique to the <em>private key</em>. And, it is impossible to derive the <em>private key</em> from its corresponding <em>public key</em>.</li>
+</ul>
+<p>Due to the uniqueness of a <em>public key</em> to its <em>private key</em>, and the infeasibility to deduce a <em>private key</em> from its matching <em>public key</em>,</p>
+<ul>
+<li>Public keys can be used as <em>signatures</em> that users can attach to their transactions.</li>
+</ul>
+<p>This prevents fraud, and solves repudiation issues.</p>
+<p>Ethereum uses the <em>Elliptic Curve Digital Signature Algorithm</em> (ECDSA) to sign transactions.</p>
+<p>And the Keccak-256 hash function to compute public addresses and hashes of blocks.</p>
+<p>A public address, which is the last 20 bytes of the public key’s hash, is what you share with others as a <em>wallet address</em> to receive payments.</p>
+<h4 id="smart-contracts">Smart contracts</h4>
+<p>A smart contract refers to a self-executing program that performs a desired function, or carries out a specific action, when predetermined conditions are met.</p>
+<p>These actions could include:</p>
+<ul>
+<li>Transfer of value from one wallet address to another. </li>
+<li>Updating of records.</li>
+<li>Triggering other actions as defined in the contract.</li>
+</ul>
+<p>Smart contracts are stored on the blockchain, execute deterministically, and their outcome is stored on the blockchain.</p>
+<p>They therefore inherit blockchain's characteristics such as immutability, security, and transparency.</p>
+<p>For example, the terms of agreement are stipulated within the code, which is written in the Solidity language. </p>
+<p>This ensures transparency and reduces the risk of disputes.</p>
+<p><strong>Benefits for using smart contracts</strong>:</p>
+<ul>
+<li>Since smart contracts automate processes, they reduce the need for intermediaries and human intervention.</li>
+<li>All transactions are recorded on the blockchain, making them transparent and verifiable.</li>
+<li>The decentralized and cryptographic nature of the blockchain makes smart contracts highly secure and resistant to tampering.</li>
+<li>Smart contracts can streamline processes, leading to faster and more efficient transactions.</li>
+</ul>
+<p><strong>One disadvantage</strong></p>
+<p>The downside of smart contracts is in their immutability. </p>
+<p>Once a smart contract is deployed, its code cannot be altered. This means any modification requires a new smart contract to be implemented. </p>
+<h2 id="footnotes">Footnotes</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:a">
+<p>Source: IBM.com <a href="https://www.ibm.com/think/topics/blockchain">https://www.ibm.com/think/topics/blockchain</a>&#160;<a class="footnote-backref" href="#fnref:a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../blockhain-basics/selecting-a-blockchain/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Selecting a blockchain">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Selecting a blockchain
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../blockchain-infrastructure/" class="md-footer__link md-footer__link--next" aria-label="Next: Essential infrastructure">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Essential infrastructure
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Anthony Mpho Matlala
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.footer"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1247 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://empieicho.github.io/web3pulse/blockchain-apis/more-api-types/">
+      
+      
+        <link rel="prev" href="../types-of-b-apis/">
+      
+      
+        <link rel="next" href="../how-to-use-apis/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/just-pulse.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>More blockchain API types - Blockchain Research Portal</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRed+Hat+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Red Hat Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#node-apis" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Blockchain Research Portal" class="md-header__button md-logo" aria-label="Blockchain Research Portal" data-md-component="logo">
+      
+  <img src="../../assets/web3pulse_logo1.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Blockchain Research Portal
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              More blockchain API types
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="deep-purple"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Blockchain Research Portal" class="md-nav__button md-logo" aria-label="Blockchain Research Portal" data-md-component="logo">
+      
+  <img src="../../assets/web3pulse_logo1.png" alt="logo">
+
+    </a>
+    Blockchain Research Portal
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome to Web3pulse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain basics
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain basics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Defining a blockchain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/blockchain-features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/blockchain-usecases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain use cases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockhain-basics/selecting-a-blockchain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Selecting a blockchain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain infrastructure
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain infrastructure
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-infrastruture/blockchain-in-a-nutshell/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain in a nutshell
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../blockchain-infrastruture/blockchain-infrastructure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Essential infrastructure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Blockchain APIs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducing blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../types-of-b-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Types of blockchain APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    More blockchain API types
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    More blockchain API types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#node-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Node APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#smart-contract-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smart contract APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#staking-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Staking API
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identity-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identity APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exchange-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exchange APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#market-data-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Market data APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#non-fungible-token-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Non-fungible token APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#footnotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Footnotes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../how-to-use-apis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to use APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptography
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cryptography
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cryptography/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What is cryptography?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#node-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Node APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#smart-contract-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smart contract APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#staking-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Staking API
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identity-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identity APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exchange-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exchange APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#market-data-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Market data APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#non-fungible-token-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Non-fungible token APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#footnotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Footnotes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>More blockchain API types</h1>
+
+<p>The numerous types of blockchain APIs reflect the robustness of blockchain technology. </p>
+<p>Here's a continuation of the list of blockchain API types, including staking, market data, and NFT APIs.</p>
+<h2 id="node-apis">Node APIs</h2>
+<p>A <em>node</em> refers to a computer device connected to a peer-to-peer (P2P) network, and responsible for managing the blockchain. </p>
+<p>It can be thought of as both a <em>client</em> and <em>server</em>: Acting as a client to the blockchain network, and server to dApps. </p>
+<p>Without connecting to a blockchain node, developers and users of their dApps cannot read blockchain data or write data to the blockchain.<sup id="fnref:6"><a class="footnote-ref" href="#fn:6">1</a></sup> </p>
+<p>A blockchain node API is a set of programming interfaces that allows developers to interact with a blockchain network.</p>
+<p>Blockchain developers often outsource the task of running infrastructure to a blockchain node provider.</p>
+<p>Node providers such as <a href="https://gateway.fm/">Gateway.fm</a>, Infura and Alchemy offer developers access to blockchains through robust APIs.</p>
+<p>Node APIs are therefore what developers need to connect to blockchain nodes, read and write data on the blockchain. </p>
+<p>They also enable querying historical data, broadcasting transactions, and interacting with smart contracts without the need to build their own blockchain platform.</p>
+<p><em>Examples</em>: <a href="https://gateway.fm/">Gateway.fm</a>, <a href="https://www.infura.io/platform/how-it-works">Infura</a>, and <a href="https://www.alchemy.com/supernode">Alchemy</a>.</p>
+<h2 id="smart-contract-apis">Smart contract APIs</h2>
+<p>Smart contract APIs provide connectivity for on-chain smart contracts. </p>
+<p>They essentially define how applications can send data to and retrieve data from on-chain smart contracts. </p>
+<p>Smart contract APIs equip developers with tools to deploy, automate, scale, and efficiently manage smart contracts on various blockchain networks. </p>
+<p>These type of APIs simplify the process of executing complex smart contract functions and retrieving contract data.</p>
+<p><em>Examples</em>: </p>
+<ul>
+<li><a href="https://web3js.readthedocs.io/en/v1.10.0/">Web3.js</a>: A library for interacting with the Ethereum blockchain and its smart contracts. </li>
+<li><a href="https://neo-one.io/docs/smart-contract-apis">NEO•ONE</a>: A platform-specific library for interacting with NEO blockchain smart contracts. </li>
+<li><a href="https://docs.bitquery.io/docs/examples/calls/smartcontract/">Bitquery</a>: An API that helps retrieve information about smart contract transactions, including details about the contract function called, input/output parameters, and more.</li>
+</ul>
+<h2 id="staking-api">Staking API</h2>
+<p>Staking APIs enable developers to seamlessly integrate staking functionality into their applications, and thus simplifying staking operations and reward management across multiple Proof-of-Stake (PoS) blockchains.</p>
+<p>PoS blockchains rely on participants locking up their tokens in the network—a process known as <em>staking</em>.</p>
+<p>By staking, participants stand a chance to validate transactions and create new blocks.</p>
+<p>For example, Ethereum validators must stake a minimum of 32 ETH to participate.</p>
+<p>Blockchains incentivize stakers through network inflation and transaction fees.</p>
+<p>To participate, stakers must be able to perform key actions—such as staking, unstaking, and claiming rewards.</p>
+<p>Staking APIs provide the protocols for staking activities, ensuring transparency and management of the process itself.</p>
+<p><strong>Multi-chain staking APIs</strong> empower users to </p>
+<ul>
+<li>
+<p><em>Analyze</em> staking flows across protocols, </p>
+</li>
+<li>
+<p><em>Assess</em> demand for specific providers, </p>
+</li>
+<li>
+<p><em>Model</em> the impact of staking dynamics on price movements, </p>
+</li>
+</ul>
+<p>and ultimately make smarter decisions.</p>
+<p><em>Examples</em>: Stakeway's staking APIs. </p>
+<h2 id="identity-apis">Identity APIs</h2>
+<p>Identity API is a type of API that focuses on managing user authentication, authorization, and identity information—helping developers ensure secure interaction with dApps. </p>
+<p>Identity APIs enable functionalities like user registration, login, password management, and social login integration. </p>
+<p>They can be used to create applications that demand user authentication and verification, like online voting systems.</p>
+<p>Key features of Identity APIs:</p>
+<ul>
+<li><em>User Registration</em>: Allows users to create new accounts.</li>
+<li><em>Login</em>: Facilitates user authentication and access to protected resources. </li>
+<li><em>Password Management</em>: Enables users to reset, change, and manage their passwords. </li>
+<li><em>Social Login Integration</em>: Allows users to log in using their existing social media accounts. </li>
+<li><em>Profile Management</em>: Enables users to update their profile information. </li>
+<li><em>Authentication and Authorization</em>: Verifies user identities and grants access to specific resources based on their roles and permissions. </li>
+</ul>
+<p><em>Examples</em>:</p>
+<ul>
+<li><a href="https://docs.privado.id/docs/wallet/wallet-sdk/polygonid-sdk/identity/get-identity/">Privado ID</a>: Provides a decentralized identity layer for Web3, offering tools for managing and verifying identities.</li>
+<li><a href="https://developer.reachfive.com/openapi/identity.html">ReachFive Identity API</a>: A REST API focused on user authentication and identity management. </li>
+<li><a href="https://plaid.com/docs/api/products/identity/">Plaid Identity API</a>: An API that helps businesses verify the identities of new users. </li>
+<li><a href="https://docs.openstack.org/api-ref/identity/v3-ext/">OpenStack Identity API</a>: An API that generates authentication tokens for accessing OpenStack services. </li>
+</ul>
+<h2 id="exchange-apis">Exchange APIs</h2>
+<p>Exchange APIs grant access to cryptocurrency exchange data and functionalities.</p>
+<p>They provide ways for traders to access their exchange accounts programmatically so they can trade without logging into the exchange.<sup id="fnref:7"><a class="footnote-ref" href="#fn:7">2</a></sup> </p>
+<p>That means traders can use 3rd party services to execute trades, manage their portfolio, collect data on their account, and implement complex strategies.</p>
+<p>Developers can use <em>exchange APIs</em> to build applications for trading cryptocurrencies, monitoring market trends, or displaying real-time prices.<sup id="fnref:8"><a class="footnote-ref" href="#fn:8">3</a></sup> </p>
+<p>The most common features of exchange APIs include order placement, account data collection, and market data access.</p>
+<p><em>Examples</em>: <a href="https://dev.kevel.com/reference/the-exchange-api">Kevel Exchange API</a>, <a href="https://api.stackexchange.com/docs">Stack Exchange API</a>, and more.</p>
+<h2 id="market-data-apis">Market data APIs</h2>
+<p>A Market Data API is an interface that delivers real-time and historical financial market data, enabling developers to integrate this information into their applications.</p>
+<p>Like other APIs, Market Data APIs act as bridges between applications and diverse data sources—such as stocks, cryptocurrencies, and indices—providing access to prices, trading volumes, and other key metrics. </p>
+<p><em>Examples</em>: <a href="https://www.alphavantage.co/">ALPHA Vantage</a>, <a href="https://docs.alpaca.markets/docs/about-market-data-api">Alpaca</a>, <a href="https://marketstack.com/">Marketstack</a>, <a href="https://www.nasdaq.com/solutions/data/nasdaq-data-link/api">Nasdaq Data Link</a>, <a href="https://developers.deriv.com/docs/market-data-apis">deriv API</a>.</p>
+<h2 id="non-fungible-token-apis">Non-fungible token APIs</h2>
+<p>Non-Fungible Token (NFT) APIs enable developers to interact with NFT marketplaces and manage NFT-related operations. </p>
+<p>These APIs facilitate NFT creation, transfer, and querying, simplifying the development of NFT-centric applications and marketplaces.</p>
+<p>NFT APIs are particularly useful for gaming applications, digital marketplaces, and tokenized rewards systems. </p>
+<p><em>Examples</em>: <a href="https://docs.bitquery.io/docs/examples/nft/nft-api/">Bitquery</a>, <a href="https://finnworlds.com/nft-api/">Finnworlds</a>, <a href="https://www.ankr.com/docs/advanced-api/nft-methods/">Ankr Docs</a>. </p>
+<h2 id="footnotes">Footnotes</h2>
+<!-- [^1]: "Top 8 Blockchain APIs for Developers", https://www.moesif.com/blog/api-product-management/api-analytics/Top-8-Blockchain-APIs-For-Developers/
+[^2]: APIs are brokendown in the AWS docs, here https://aws.amazon.com/what-is/api/
+[^3]: Source: SYNTERNET https://www.synternet.com/post/rpc-vs-api 
+[^4]: As defined in transak.com's blogpost https://transak.com/blog/what-is-a-blockchain-explorer-a-search-engine-for-blockchains 
+[^5]: Thirdweb's blogpost https://blog.thirdweb.com/what-a-blockchain-api-is-and-how-to-use-it/   -->
+
+<!-- [^9]: Source: webisoft.com https://webisoft.com/articles/how-to-use-blockchain-api/  -->
+
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:6">
+<p>Source: Infura.io, <a href="https://www.infura.io/blog/post/how-to-choose-a-blockchain-node-provider">https://www.infura.io/blog/post/how-to-choose-a-blockchain-node-provider</a>&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:7">
+<p>Source: <a href="https://academy.shrimpy.io/post/what-are-exchange-api-keys">https://academy.shrimpy.io/post/what-are-exchange-api-keys</a>&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8">
+<p>"The Role of Blockchain APIs in the Web3 Ecosystem", a blogpost by Ukezi Ebenezer Nwachukwu on Medium, <a href="https://medium.com/@Ukeziebenezer/the-role-of-blockchain-apis-in-the-web3-ecosystem-3cb8d1b3f5ae">https://medium.com/@Ukeziebenezer/the-role-of-blockchain-apis-in-the-web3-ecosystem-3cb8d1b3f5ae</a>&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../types-of-b-apis/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Types of blockchain APIs">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Types of blockchain APIs
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../how-to-use-apis/" class="md-footer__link md-footer__link--next" aria-label="Next: How to use APIs">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                How to use APIs
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Anthony Mpho Matlala
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.footer"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
