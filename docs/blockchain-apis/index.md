@@ -25,5 +25,5 @@ It is through blockchain APIs that users or developers can,
 
 ## Footnotes
 
-[^1]: "Top 8 Blockchain APIs for Developers", https://www.moesif.com/blog/api-product-management/api-analytics/Top-8-Blockchain-APIs-For-Developers/
-[^2]: APIs are brokendown in the AWS docs, here https://aws.amazon.com/what-is/api/
+[^1]: "Top 8 Blockchain APIs for Developers", <https://www.moesif.com/blog/api-product-management/api-analytics/Top-8-Blockchain-APIs-For-Developers/>
+[^2]: APIs are brokendown in the AWS docs, here <https://aws.amazon.com/what-is/api/>

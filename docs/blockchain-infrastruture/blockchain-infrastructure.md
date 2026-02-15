@@ -240,15 +240,14 @@ Although blockchain projects might be intimidating, support exists in the form o
 
 <!-- [^a]: Source: IBM.com https://www.ibm.com/think/topics/blockchain  -->
 
-[^b]: Source: Shardeum https://shardeum.org/blog/blockchain-infrastructure/ 
+[^b]: Source: Shardeum <https://shardeum.org/blog/blockchain-infrastructure/> 
 
-[^c]: Source: Sui Foundation https://blog.sui.io/blockchain-infrastructure-explained/ 
+[^c]: Source: Sui Foundation <https://blog.sui.io/blockchain-infrastructure-explained/> 
 
-[^d]: Source: oreilly.com https://www.oreilly.com/library/view/mastering-ethereum/9781491971932/ch03.html 
+[^d]: Source: oreilly.com <https://www.oreilly.com/library/view/mastering-ethereum/9781491971932/ch03.html> 
 
-[^e]: Source: Ethereum.org https://ethereum.org/en/developers/docs/nodes-and-clients/ 
+[^e]: Source: Ethereum.org <https://ethereum.org/en/developers/docs/nodes-and-clients/> 
 
-[^f]: Source: Hacken.io https://hacken.io/discover/blockchain-oracles/ 
+[^f]: Source: Hacken.io <https://hacken.io/discover/blockchain-oracles/> 
 
-[^g]: Source: "Top 8 Blockchain APIs for Developers", https://www.moesif.com/blog/api-product-management/api-analytics/Top-8-Blockchain-APIs-For-Developers/ 
-
+[^g]: Source: "Top 8 Blockchain APIs for Developers", <https://www.moesif.com/blog/api-product-management/api-analytics/Top-8-Blockchain-APIs-For-Developers/> 

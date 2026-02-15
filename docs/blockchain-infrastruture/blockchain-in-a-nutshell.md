@@ -249,4 +249,4 @@ Once a smart contract is deployed, its code cannot be altered. This means any mo
 ## Footnotes
 
 
-[^a]: Source: IBM.com https://www.ibm.com/think/topics/blockchain 
+[^a]: Source: IBM.com <https://www.ibm.com/think/topics/blockchain> 

@@ -122,9 +122,9 @@ We summarise more use cases in the table below.
 ## Footnotes
 
 
-[^9]: Source: Future Thinkers https://futurethinkers.org/industries-blockchain-disrupt/ 
-[^10]: Source: Bernard Marr https://bernardmarr.com/here-are-10-industries-blockchain-is-likely-to-disrupt/ 
-[^11]: Source: Forbes Tech Council https://www.forbes.com/councils/forbestechcouncil/2023/04/12/18-ways-blockchain-could-soon-disrupt-multiple-functions-and-industries/
+[^9]: Source: Future Thinkers <https://futurethinkers.org/industries-blockchain-disrupt/> 
+[^10]: Source: Bernard Marr <https://bernardmarr.com/here-are-10-industries-blockchain-is-likely-to-disrupt/> 
+[^11]: Source: Forbes Tech Council <https://www.forbes.com/councils/forbestechcouncil/2023/04/12/18-ways-blockchain-could-soon-disrupt-multiple-functions-and-industries/> 
 [^12]: Definition: Provenance of assets refers to the historical record and traceability of an asset's origin, ownership, and transaction history.
 <!-- [^13]:  Source: The Capital https://medium.com/thecapital/how-to-choose-the-right-blockchain-for-your-business-needs-0a7d954a64c0  -->
 

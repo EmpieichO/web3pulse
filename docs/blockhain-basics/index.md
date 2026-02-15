@@ -20,8 +20,8 @@ This reflects how the definition of blockchain centers around its usage as a tec
 ## Footnotes
 
 
-[^1]: Source: Oxford Dictionary (online) https://languages.oup.com/google-dictionary-en/ 
-[^2]: Source: Investopedia https://www.investopedia.com/terms/b/blockchain.asp)
-[^3]: Source: E. M. Adere. "Toward a Definition of Blockchain: Analyzing Definitions to Propose a Definition", Knowl. Org. 51(2024) No.6.
-[^4]: Source: Lorenzo Ghiro et al, "What is a Blockchain? A Definition to Clarify the Role of the Blockchain in the Internet of Things", 2021. 
+[^1]: Source: Oxford Dictionary (online) <https://languages.oup.com/google-dictionary-en/> 
+[^2]: Source: Investopedia <https://www.investopedia.com/terms/b/blockchain.asp>)
+[^3]: Source: E. M. Adere. "Toward a Definition of Blockchain: Analyzing Definitions to Propose a Definition", Knowl. Org. 51(2024) No.6. https://www.nomos-elibrary.de/10.5771/0943-7444-2024-6-I.pdf
+[^4]: Source: Lorenzo Ghiro et al, "What is a Blockchain? A Definition to Clarify the Role of the Blockchain in the Internet of Things", 2021. <https://arxiv.org/pdf/2102.03750>
 

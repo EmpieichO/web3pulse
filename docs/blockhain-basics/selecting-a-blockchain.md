@@ -53,6 +53,6 @@ Partnering with businesses offering certain services – Infrastructure-as-a-Ser
 
 ## Footnotes
 
-[^13]:  Source: The Capital https://medium.com/thecapital/how-to-choose-the-right-blockchain-for-your-business-needs-0a7d954a64c0 
+[^13]:  Source: The Capital <https://medium.com/thecapital/how-to-choose-the-right-blockchain-for-your-business-needs-0a7d954a64c0> 
 
  

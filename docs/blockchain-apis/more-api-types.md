@@ -139,8 +139,10 @@ NFT APIs are particularly useful for gaming applications, digital marketplaces, 
 [^4]: As defined in transak.com's blogpost https://transak.com/blog/what-is-a-blockchain-explorer-a-search-engine-for-blockchains 
 [^5]: Thirdweb's blogpost https://blog.thirdweb.com/what-a-blockchain-api-is-and-how-to-use-it/   -->
 
-[^6]: Source: Infura.io, https://www.infura.io/blog/post/how-to-choose-a-blockchain-node-provider 
-[^7]: Source: https://academy.shrimpy.io/post/what-are-exchange-api-keys 
+[^6]: Source: Infura.io, <https://www.infura.io/blog/post/how-to-choose-a-blockchain-node-provider> 
 
-[^8]:  "The Role of Blockchain APIs in the Web3 Ecosystem", a blogpost by Ukezi Ebenezer Nwachukwu on Medium, https://medium.com/@Ukeziebenezer/the-role-of-blockchain-apis-in-the-web3-ecosystem-3cb8d1b3f5ae 
+[^7]: Source: <https://academy.shrimpy.io/post/what-are-exchange-api-keys> 
+
+[^8]:  "The Role of Blockchain APIs in the Web3 Ecosystem", a blogpost by Ukezi Ebenezer Nwachukwu on Medium, <https://medium.com/@Ukeziebenezer/the-role-of-blockchain-apis-in-the-web3-ecosystem-3cb8d1b3f5ae> 
+
 <!-- [^9]: Source: webisoft.com https://webisoft.com/articles/how-to-use-blockchain-api/  -->

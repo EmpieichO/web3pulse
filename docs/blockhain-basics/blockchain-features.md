@@ -231,9 +231,10 @@ The table below gives a brief summary of how the types of blockchains compare.
 ## Footnotes
 
 
-[^5]: Source: CoinMarketCap https://coinmarketcap.com/ 
-[^6]: Source: Fortune Business Insights https://www.fortunebusinessinsights.com/industry-reports/blockchain-market-100072 
-[^7]: Source: Crypto Council for Innovation https://cryptoforinnovation.org/ethereum-staking-mechanics-a-step-by-step-explanation/ 
+[^5]: Source: CoinMarketCap <https://coinmarketcap.com/> 
 
-[^8]: Source: Emeritus https://emeritus.org/blog/types-of-blockchain/ 
+[^6]: Source: Fortune Business Insights <https://www.fortunebusinessinsights.com/industry-reports/blockchain-market-100072> 
 
+[^7]: Source: Crypto Council for Innovation <https://cryptoforinnovation.org/ethereum-staking-mechanics-a-step-by-step-explanation/> 
+
+[^8]: Source: Emeritus <https://emeritus.org/blog/types-of-blockchain/> 
